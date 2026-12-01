@@ -72,6 +72,66 @@
     ]
   },
   {
+    "id": "the-friday-deploy",
+    "title": "The Friday Deploy newspaper",
+    "subtitle": "All the AWS news fit to print",
+    "description": "A weekly, old-school newspaper that turns the latest AWS releases, Kiro updates, agent tooling, and cloud news into a printable edition.",
+    "kind": "series",
+    "articles": [
+      {
+        "id": "the-friday-deploy-issue-1",
+        "order": 0,
+        "title": "The Friday Deploy - Issue #1 - AWS Emulator, Kiro on Android, Strands and crosswrod",
+        "description": "Drop the short videos and stop scrolling. Here is your weekly AWS newspaper, 20th century style. Read it on your computer or print it to read it by the fireplace.",
+        "topics": "AWS weekly news · Kiro · Strands · Cognito",
+        "image": "https://prod-assets.cosmic.aws.dev/a/3M3wLgbYFAVJFc7JH3TkNuRlMjf/c6f3.webp",
+        "date": "2026-11-13",
+        "tags": ["series", "aws", "ai", "kiro", "amazon-bedrock-agentcore", "strands", "amazon-cognito"],
+        "links": [
+          {
+            "platform": "aws",
+            "label": "Builder Center",
+            "url": "https://builder.aws.com/content/3Ly5FDduBICSzKHony9H9qy6D5h/the-friday-deploy-issue-1-aws-emulator-kiro-on-android-strands-and-crosswrod"
+          }
+        ]
+      },
+      {
+        "id": "the-friday-deploy-issue-2",
+        "order": 1,
+        "title": "The Friday Deploy - Issue #2 - Lambda GPUs, Kiro web has a terminal, Cognito speaks MCP, and more...",
+        "description": "171 AWS posts landed this week. We read them all, so you don't have to. Here's The Friday Deploy, No. 2. It's hot off the press and still smells like ink.",
+        "topics": "Lambda GPUs · Kiro · Cognito · Aurora",
+        "image": "https://prod-assets.cosmic.aws.dev/a/3MOIPbUAiGBYOxnVjIdgRyoQbbr/the-.webp",
+        "date": "2026-11-20",
+        "tags": ["series", "aws", "ai", "kiro", "amazon-cognito", "amazon-aurora", "agentic-ai", "aws-lambda"],
+        "links": [
+          {
+            "platform": "aws",
+            "label": "Builder Center",
+            "url": "https://builder.aws.com/content/3Ly5X50IC6cq2E9od569h1uhWwS/the-friday-deploy-issue-2-lambda-gpus-kiro-web-has-a-terminal-cognito-speaks-mcp-and-more"
+          }
+        ]
+      },
+      {
+        "id": "the-friday-deploy-issue-3",
+        "order": 2,
+        "title": "The Friday Deploy - Issue #3 - AWS Lights Up Shadow APIs!, Kiro on your iPhone, and more...",
+        "description": "AWS lights up shadow APIs. API Gateway's new API Portal finds APIs and AI endpoints, and new AWS WAF rules protect them. Also: Kiro on the iPhone, 206 new CloudFormation types, Envoy on Elastic Load Balancing, and Cloud Crossword No. 3. Nov 20 to 27.",
+        "topics": "API security · Kiro · CloudFormation · Strands",
+        "image": "https://prod-assets.cosmic.aws.dev/a/3Min4m8kal3R5hYLagP0X7DALP9/the-.webp",
+        "date": "2026-11-28",
+        "tags": ["series", "aws", "ai", "kiro", "api", "strands", "aws-lambda"],
+        "links": [
+          {
+            "platform": "aws",
+            "label": "Builder Center",
+            "url": "https://builder.aws.com/content/3Mimd6cizK05TWNuPfEL6bTKrI1/the-friday-deploy-issue-3-aws-lights-up-shadow-apis-kiro-on-your-iphone-and-more"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ai-meets-the-web",
     "title": "AI meets the Web",
     "subtitle": "Browser-native AI for Web developers",
