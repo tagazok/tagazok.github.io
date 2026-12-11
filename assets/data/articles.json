@@ -128,6 +128,40 @@
             "url": "https://builder.aws.com/content/3Mimd6cizK05TWNuPfEL6bTKrI1/the-friday-deploy-issue-3-aws-lights-up-shadow-apis-kiro-on-your-iphone-and-more"
           }
         ]
+      },
+      {
+        "id": "the-friday-deploy-issue-4",
+        "order": 3,
+        "title": "The Friday Deploy - Issue #4 re:Invent edition - Amazon Ergo, Amplify gen3, Strands Rust, and more...",
+        "description": "Amazon Ergo lands on Bedrock, Kiro reviews your branch, Amplify returns, Greenlight sets rules for agents, and more from 110 AWS launches.",
+        "topics": "Amazon Ergo · Kiro reviewer · Amplify Gen 3 · Strands Rust",
+        "image": "https://prod-assets.cosmic.aws.dev/a/3N2EHyZIcnL1hMsqdN2INxpGclW/228d.webp",
+        "date": "2026-12-05",
+        "tags": ["series", "aws", "ai", "kiro", "amazon-bedrock", "aws-amplify", "amazon-athena"],
+        "links": [
+          {
+            "platform": "aws",
+            "label": "Builder Center",
+            "url": "https://builder.aws.com/content/3N2DiVWk5RCs3to2PfqVmULuuuu/the-friday-deploy-issue-4-reinvent-edition-amazon-ergo-amplify-gen3-strands-rust-and-more"
+          }
+        ]
+      },
+      {
+        "id": "the-friday-deploy-issue-5",
+        "order": 4,
+        "title": "The Friday Deploy - Issue #5 - NeptuneMemory, Kiro background jobs, Bedrock console, and more...",
+        "description": "NeptuneMemory gives AI agents long-term memory. Plus Kiro background jobs, a new Bedrock console and SES Autonomous Replies. AWS news, Dec 4 to 11.",
+        "topics": "NeptuneMemory · Kiro background jobs · Bedrock console · SES Autonomous Replies",
+        "image": "https://prod-assets.cosmic.aws.dev/a/3NL6nFH6KkaGzuGypE5GSU8vzXk/the-.webp",
+        "date": "2026-12-11",
+        "tags": ["series", "aws", "ai", "amazon-neptune", "kiro", "amazon-bedrock"],
+        "links": [
+          {
+            "platform": "aws",
+            "label": "Builder Center",
+            "url": "https://builder.aws.com/content/3NL6cKB2uWWZA0fW1L0ntLwYh6a/the-friday-deploy-issue-5-neptunememory-kiro-background-jobs-bedrock-console-and-more"
+          }
+        ]
       }
     ]
   },
