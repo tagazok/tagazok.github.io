@@ -162,6 +162,23 @@
             "url": "https://builder.aws.com/content/3NL6cKB2uWWZA0fW1L0ntLwYh6a/the-friday-deploy-issue-5-neptunememory-kiro-background-jobs-bedrock-console-and-more"
           }
         ]
+      },
+      {
+        "id": "the-friday-deploy-issue-6",
+        "order": 5,
+        "title": "The Friday Deploy - Issue #6 - Hacker Agents Hit a Wall!, AWS Network Firewall, new comic strip, and more...",
+        "description": "Network Firewall and WAF now block infrastructure tied to agentic attack tools. Plus Kiro kmux, a FinOps agent and stack aliases. AWS news, Dec 11 to 18.",
+        "topics": "AWS Network Firewall · Kiro kmux · FinOps · CloudFormation",
+        "image": "https://prod-assets.cosmic.aws.dev/a/3NgZrvKGGVjoiNoRpWiVvzDOi1p/the-.webp",
+        "date": "2026-12-19",
+        "tags": ["series", "aws", "ai", "kiro", "aws-network-firewall", "aws-waf", "finops", "aws-cloudformation"],
+        "links": [
+          {
+            "platform": "aws",
+            "label": "Builder Center",
+            "url": "https://builder.aws.com/content/3NgZLA3RgJ9qqEnRoSHsKWuLQ0p/the-friday-deploy-issue-6-hacker-agents-hit-a-wall-aws-network-firewall-new-comic-strip-and-more"
+          }
+        ]
       }
     ]
   },
